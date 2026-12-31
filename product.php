@@ -259,6 +259,25 @@ require_once __DIR__ . '/header.php';
                         Order Now (COD) &rarr;
                     </button>
                 </div>
+
+                <!-- Direct WhatsApp Order Box: Dono WhatsApp numbers ke clickable buttons -->
+                <div style="margin-top:16px;background-color:#ECFDF5;border:1px solid #10B981;border-radius:10px;padding:12px 14px;">
+                    <div style="font-weight:bold;color:#065F46;font-size:13px;margin-bottom:8px;">
+                        &#128241; Order Directly on WhatsApp (Size &amp; Quantity ke sath):
+                    </div>
+                    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+                        <button type="button"
+                                onclick="orderOnWhatsApp('<?php echo e(WHATSAPP_1_DIGITS); ?>')"
+                                style="flex:1 1 170px;background-color:#065F46;color:#FFFFFF;border:none;border-radius:8px;padding:9px 12px;font-size:13px;font-weight:bold;cursor:pointer;">
+                            WhatsApp: <?php echo e(WHATSAPP_1_DISPLAY); ?>
+                        </button>
+                        <button type="button"
+                                onclick="orderOnWhatsApp('<?php echo e(WHATSAPP_2_DIGITS); ?>')"
+                                style="flex:1 1 170px;background-color:#047857;color:#FFFFFF;border:none;border-radius:8px;padding:9px 12px;font-size:13px;font-weight:bold;cursor:pointer;">
+                            WhatsApp: <?php echo e(WHATSAPP_2_DISPLAY); ?>
+                        </button>
+                    </div>
+                </div>
             </form>
         </div>
     </div>
@@ -325,6 +344,29 @@ function validateProductForm() {
         return false;
     }
     return true;
+}
+
+/**
+ * JavaScript Function: orderOnWhatsApp(phoneDigits)
+ * Kaam: Selected size aur quantity ke sath WhatsApp chat kholta hai taake customer
+ * seedha WhatsApp par dress order kar sake.
+ */
+function orderOnWhatsApp(phoneDigits) {
+    var selectedSize = document.getElementById('selectedSizeInput').value;
+    var qty = parseInt(document.getElementById('quantityInput').value, 10) || 1;
+    if (selectedSize === '') {
+        document.getElementById('sizeErrorMsg').style.display = 'block';
+        alert('Barah-e-karam pehle Size (S, M, L, XL) select karein!');
+        return;
+    }
+    var productName = <?php echo json_encode($product['name']); ?>;
+    var productPrice = <?php echo json_encode(format_pkr($final_price)); ?>;
+    var msg = 'Assalam o Alaikum! Mujhe SS E-Commerce (Libaas Lane) se ye dress order karni hai:\n' +
+              'Dress: ' + productName + '\n' +
+              'Size: ' + selectedSize + '\n' +
+              'Quantity: ' + qty + '\n' +
+              'Price: ' + productPrice;
+    window.open('https://wa.me/' + phoneDigits + '?text=' + encodeURIComponent(msg), '_blank');
 }
 </script>
 

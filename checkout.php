@@ -408,6 +408,17 @@ require_once __DIR__ . '/header.php';
                     <span><?php echo format_pkr($grand_total); ?></span>
                 </div>
             </div>
+
+            <!-- WhatsApp Order Help Box -->
+            <div style="margin-top:16px;background-color:#ECFDF5;border:1px solid #10B981;border-radius:10px;padding:12px;font-size:13px;">
+                <strong style="color:#065F46;display:block;margin-bottom:6px;">&#128241; Order Help / WhatsApp Support:</strong>
+                <a href="<?php echo e(whatsapp_url(WHATSAPP_1_DIGITS, 'Assalam o Alaikum! Mujhe Checkout / Order ke bare mein madad chahiye.')); ?>" target="_blank" style="display:block;color:#065F46;font-weight:bold;text-decoration:underline;margin-bottom:4px;">
+                    WhatsApp 1: <?php echo e(WHATSAPP_1_DISPLAY); ?>
+                </a>
+                <a href="<?php echo e(whatsapp_url(WHATSAPP_2_DIGITS, 'Assalam o Alaikum! Mujhe Checkout / Order ke bare mein madad chahiye.')); ?>" target="_blank" style="display:block;color:#065F46;font-weight:bold;text-decoration:underline;">
+                    WhatsApp 2: <?php echo e(WHATSAPP_2_DISPLAY); ?>
+                </a>
+            </div>
         </div>
     </div>
 

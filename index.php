@@ -3,9 +3,9 @@
  * ============================================================================
  * File Name: index.php
  * Ye website ka Home Page hai.
- * Is mein hero banner, Categories section (Ladies & Men), Featured Products
- * (database se load hote hain), Festive Sale Products (discount wale kapre)
- * aur Brand Features section shamil hain.
+ * Is mein sab se upar 5 badi shopping images ka Left/Right slider hai,
+ * aur us ke neeche hero banner, Categories section (Ladies & Men), Featured Products
+ * (database se load hote hain), aur Festive Sale Products shamil hain.
  * Ye file db.php, header.php aur footer.php se connect hoti hai aur har product card
  * product.php?id=... par link karta hai.
  * ============================================================================
@@ -49,6 +49,182 @@ if ($stmt_sale) {
     $stmt_sale->close();
 }
 ?>
+
+<!-- ========================================================================
+     SECTION 0: Front Shopping Image Slider (5 Badi Shopping Images — Left / Right)
+     Ye slider page ke bilkul shuru mein 5 badi shopping tasveerein left/right slide karta hai.
+     Is mein sirf simple HTML, inline CSS aur basic JavaScript istemal hui hai.
+     ======================================================================== -->
+<section style="position:relative;width:100%;overflow:hidden;border:2px solid #D4AF37;border-radius:18px;background-color:#FFF6D1;margin-bottom:28px;box-shadow:0 6px 20px rgba(107,20,38,0.12);box-sizing:border-box;">
+
+    <!-- Slider Track: 5 slides ke liye width 500% aur har slide 20% hai, margin-left se left/right slide hota hai -->
+    <div id="bannerTrack" style="display:flex;width:500%;margin-left:0%;transition:margin-left 0.45s ease;">
+
+        <!-- Slide 1: Ladies New Collection Banner -->
+        <div style="width:20%;position:relative;flex-shrink:0;">
+            <!-- Bari Shopping Image 1 -->
+            <img src="images/banner-1.png" alt="SS E-Commerce Ladies Collection" style="width:100%;height:410px;object-fit:cover;object-position:center 20%;display:block;">
+            <!-- Image ke neeche maroon aur gold caption patti -->
+            <div style="position:absolute;bottom:0;left:0;right:0;background-color:rgba(78,13,27,0.82);color:#FFF6D1;padding:14px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;border-top:2px solid #D4AF37;">
+                <div>
+                    <div style="font-size:12px;color:#FDE68A;font-weight:bold;letter-spacing:1px;">SS E-Commerce — LIBAAS LANE</div>
+                    <div style="font-size:20px;font-weight:bold;">Ladies Festive &amp; Embroidered Collection</div>
+                </div>
+                <a href="ladies.php" style="background-color:#FDE68A;color:#4E0D1B;text-decoration:none;padding:9px 18px;border-radius:8px;font-weight:bold;font-size:13px;border:1px solid #D4AF37;">
+                    Shop Ladies &rarr;
+                </a>
+            </div>
+        </div>
+
+        <!-- Slide 2: Men's Collection Banner -->
+        <div style="width:20%;position:relative;flex-shrink:0;">
+            <!-- Bari Shopping Image 2 -->
+            <img src="images/banner-2.png" alt="SS E-Commerce Men Collection" style="width:100%;height:410px;object-fit:cover;object-position:center 20%;display:block;">
+            <div style="position:absolute;bottom:0;left:0;right:0;background-color:rgba(78,13,27,0.82);color:#FFF6D1;padding:14px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;border-top:2px solid #D4AF37;">
+                <div>
+                    <div style="font-size:12px;color:#FDE68A;font-weight:bold;letter-spacing:1px;">CLASSIC MENSWEAR</div>
+                    <div style="font-size:20px;font-weight:bold;">Men's Prince Coat, Sherwani &amp; Kurta</div>
+                </div>
+                <a href="men.php" style="background-color:#FDE68A;color:#4E0D1B;text-decoration:none;padding:9px 18px;border-radius:8px;font-weight:bold;font-size:13px;border:1px solid #D4AF37;">
+                    Shop Men &rarr;
+                </a>
+            </div>
+        </div>
+
+        <!-- Slide 3: Festive & Wedding Zari Wear Banner -->
+        <div style="width:20%;position:relative;flex-shrink:0;">
+            <!-- Bari Shopping Image 3 -->
+            <img src="images/banner-3.png" alt="Festive Zari & Wedding Wear" style="width:100%;height:410px;object-fit:cover;object-position:center 15%;display:block;">
+            <div style="position:absolute;bottom:0;left:0;right:0;background-color:rgba(78,13,27,0.82);color:#FFF6D1;padding:14px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;border-top:2px solid #D4AF37;">
+                <div>
+                    <div style="font-size:12px;color:#FDE68A;font-weight:bold;letter-spacing:1px;">SHADI &amp; EID SPECIAL</div>
+                    <div style="font-size:20px;font-weight:bold;">Royal Bridal &amp; Groom Festive Wear</div>
+                </div>
+                <a href="sale.php" style="background-color:#FDE68A;color:#4E0D1B;text-decoration:none;padding:9px 18px;border-radius:8px;font-weight:bold;font-size:13px;border:1px solid #D4AF37;">
+                    View Sale &rarr;
+                </a>
+            </div>
+        </div>
+
+        <!-- Slide 4: Pure Fabrics & Traditional Prints Banner -->
+        <div style="width:20%;position:relative;flex-shrink:0;">
+            <!-- Bari Shopping Image 4 -->
+            <img src="images/banner-4.png" alt="Pure Pakistani Fabrics" style="width:100%;height:410px;object-fit:cover;object-position:center;display:block;">
+            <div style="position:absolute;bottom:0;left:0;right:0;background-color:rgba(78,13,27,0.82);color:#FFF6D1;padding:14px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;border-top:2px solid #D4AF37;">
+                <div>
+                    <div style="font-size:12px;color:#FDE68A;font-weight:bold;letter-spacing:1px;">LUXURY BOUTIQUE DISPLAY</div>
+                    <div style="font-size:20px;font-weight:bold;">Swiss Lawn, Boski, Chiffon &amp; Velvet</div>
+                </div>
+                <a href="search.php" style="background-color:#FDE68A;color:#4E0D1B;text-decoration:none;padding:9px 18px;border-radius:8px;font-weight:bold;font-size:13px;border:1px solid #D4AF37;">
+                    Search Fabrics &rarr;
+                </a>
+            </div>
+        </div>
+
+        <!-- Slide 5: Festive Discount & Price List Banner -->
+        <div style="width:20%;position:relative;flex-shrink:0;">
+            <!-- Bari Shopping Image 5 -->
+            <img src="images/banner-5.png" alt="Up to 25% Off Sale" style="width:100%;height:410px;object-fit:cover;object-position:center;display:block;">
+            <div style="position:absolute;bottom:0;left:0;right:0;background-color:rgba(78,13,27,0.82);color:#FFF6D1;padding:14px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;border-top:2px solid #D4AF37;">
+                <div>
+                    <div style="font-size:12px;color:#FDE68A;font-weight:bold;letter-spacing:1px;">UP TO 25% OFF</div>
+                    <div style="font-size:20px;font-weight:bold;">Cash on Delivery &amp; WhatsApp Ordering</div>
+                </div>
+                <a href="price-list.php" style="background-color:#FDE68A;color:#4E0D1B;text-decoration:none;padding:9px 18px;border-radius:8px;font-weight:bold;font-size:13px;border:1px solid #D4AF37;">
+                    Full Price List &rarr;
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Left Arrow Button: Pichli tasveer par jane ke liye -->
+    <button type="button" onclick="prevSlide()" aria-label="Previous Image"
+            style="position:absolute;top:42%;left:12px;background-color:rgba(107,20,38,0.85);color:#FFF6D1;border:2px solid #D4AF37;border-radius:50%;width:42px;height:42px;font-size:20px;font-weight:bold;cursor:pointer;">
+        &#10094;
+    </button>
+
+    <!-- Right Arrow Button: Agli tasveer par jane ke liye -->
+    <button type="button" onclick="nextSlide()" aria-label="Next Image"
+            style="position:absolute;top:42%;right:12px;background-color:rgba(107,20,38,0.85);color:#FFF6D1;border:2px solid #D4AF37;border-radius:50%;width:42px;height:42px;font-size:20px;font-weight:bold;cursor:pointer;">
+        &#10095;
+    </button>
+
+    <!-- Bottom Dots Bar: User kisi bhi dot par click karke seedha us image par ja sakta hai -->
+    <div style="background-color:#FFF9E2;padding:9px 12px;display:flex;justify-content:center;align-items:center;gap:8px;border-top:1px solid #E5C87B;">
+        <button type="button" onclick="goToSlide(0)" class="banner-dot" style="width:26px;height:10px;border-radius:10px;border:1px solid #6B1426;background-color:#6B1426;cursor:pointer;"></button>
+        <button type="button" onclick="goToSlide(1)" class="banner-dot" style="width:12px;height:10px;border-radius:10px;border:1px solid #C89B3C;background-color:#FDE68A;cursor:pointer;"></button>
+        <button type="button" onclick="goToSlide(2)" class="banner-dot" style="width:12px;height:10px;border-radius:10px;border:1px solid #C89B3C;background-color:#FDE68A;cursor:pointer;"></button>
+        <button type="button" onclick="goToSlide(3)" class="banner-dot" style="width:12px;height:10px;border-radius:10px;border:1px solid #C89B3C;background-color:#FDE68A;cursor:pointer;"></button>
+        <button type="button" onclick="goToSlide(4)" class="banner-dot" style="width:12px;height:10px;border-radius:10px;border:1px solid #C89B3C;background-color:#FDE68A;cursor:pointer;"></button>
+    </div>
+</section>
+
+<script>
+// Current active slide ka number (0 se 4 tak, kul 5 images)
+var currentSlide = 0;
+var totalSlides = 5;
+
+/**
+ * JavaScript Function: showSlide(index)
+ * Kaam: Diye gaye slide number par slider ko left/right move karta hai
+ * aur neeche dots ka color update karta hai.
+ */
+function showSlide(index) {
+    if (index < 0) {
+        currentSlide = totalSlides - 1;
+    } else if (index >= totalSlides) {
+        currentSlide = 0;
+    } else {
+        currentSlide = index;
+    }
+
+    var track = document.getElementById('bannerTrack');
+    if (track) {
+        // Har slide 100% jagah leti hai, is liye -100%, -200% wagaira se slide move hoti hai
+        track.style.marginLeft = '-' + (currentSlide * 100) + '%';
+    }
+
+    var dots = document.getElementsByClassName('banner-dot');
+    for (var i = 0; i < dots.length; i++) {
+        if (i === currentSlide) {
+            dots[i].style.backgroundColor = '#6B1426';
+            dots[i].style.borderColor = '#6B1426';
+            dots[i].style.width = '26px';
+        } else {
+            dots[i].style.backgroundColor = '#FDE68A';
+            dots[i].style.borderColor = '#C89B3C';
+            dots[i].style.width = '12px';
+        }
+    }
+}
+
+/**
+ * JavaScript Function: nextSlide()
+ * Kaam: Right arrow dabane par agli tasveer dikhata hai.
+ */
+function nextSlide() {
+    showSlide(currentSlide + 1);
+}
+
+/**
+ * JavaScript Function: prevSlide()
+ * Kaam: Left arrow dabane par pichli tasveer dikhata hai.
+ */
+function prevSlide() {
+    showSlide(currentSlide - 1);
+}
+
+/**
+ * JavaScript Function: goToSlide(num)
+ * Kaam: Dot par click karne se us number wali tasveer dikhata hai.
+ */
+function goToSlide(num) {
+    showSlide(num);
+}
+
+// Har 4 second baad khud agli tasveer par slide karein
+setInterval(nextSlide, 4000);
+</script>
 
 <!-- ========================================================================
      SECTION 1: Hero Banner

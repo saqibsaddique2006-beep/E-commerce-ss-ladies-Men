@@ -141,6 +141,16 @@ require_once __DIR__ . '/header.php';
         <div style="margin-top:14px;text-align:right;font-size:19px;font-weight:bold;color:#6B1426;">
             Total Amount: <?php echo format_pkr($tracked_order['total_amount']); ?>
         </div>
+        <div style="margin-top:14px;background-color:#ECFDF5;border:1px solid #10B981;border-radius:10px;padding:12px;font-size:13px;">
+            <strong style="color:#065F46;">Order Update ke liye WhatsApp Support:</strong>
+            <a href="<?php echo e(whatsapp_url(WHATSAPP_1_DIGITS, 'Assalam o Alaikum! Mujhe apne order ' . $tracked_order['order_number'] . ' ki update chahiye.')); ?>" target="_blank" style="color:#065F46;font-weight:bold;text-decoration:underline;margin-left:8px;">
+                <?php echo e(WHATSAPP_1_DISPLAY); ?>
+            </a>
+            &nbsp;|&nbsp;
+            <a href="<?php echo e(whatsapp_url(WHATSAPP_2_DIGITS, 'Assalam o Alaikum! Mujhe apne order ' . $tracked_order['order_number'] . ' ki update chahiye.')); ?>" target="_blank" style="color:#065F46;font-weight:bold;text-decoration:underline;">
+                <?php echo e(WHATSAPP_2_DISPLAY); ?>
+            </a>
+        </div>
     </section>
 <?php endif; ?>
 

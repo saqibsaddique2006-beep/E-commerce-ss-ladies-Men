@@ -1,4 +1,4 @@
-﻿-- ============================================================================
+-- ============================================================================
 -- File Name: database.sql
 -- Ye file InfinityFree (ya kisi bhi cPanel/MySQL) phpMyAdmin mein import
 -- karne ke liye hai. Is se 4 tables banti hain (products, orders, order_items,
@@ -275,10 +275,10 @@ VALUES
   0
 ),
 (
-  'Maroon & Midnight Embroidered Waistcoat Set',
+  'Navy Silk Kurta & Embroidered Waistcoat Set',
   'Men',
-  'Maroon cotton kurta aur us ke sath midnight blue embroidered formal waistcoat. Valima aur family functions ke liye mukammal festive set.',
-  'Fine Suiting & Cotton',
+  'Navy blue raw silk kurta aur us ke sath grey textured embroidered formal waistcoat. Valima aur family functions ke liye mukammal festive set.',
+  'Raw Silk & Fine Suiting',
   7800.00,
   20,
   'S,M,L,XL',

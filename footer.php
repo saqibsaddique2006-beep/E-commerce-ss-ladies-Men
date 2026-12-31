@@ -83,9 +83,18 @@
             <p style="margin:0 0 6px 0;font-size:14px;color:#FFF6D1;">
                 <strong>Delivery:</strong> 3 - 5 Working Days
             </p>
-            <p style="margin:0;font-size:14px;color:#FFF6D1;">
+            <p style="margin:0 0 8px 0;font-size:14px;color:#FFF6D1;">
                 <strong>Location:</strong> Lahore, Pakistan
             </p>
+            <div style="background-color:#6B1426;border:1px solid #D4AF37;border-radius:8px;padding:8px 10px;font-size:13px;">
+                <strong style="color:#FDE68A;display:block;margin-bottom:4px;">WhatsApp Order &amp; Support:</strong>
+                <a href="<?php echo e(whatsapp_url(WHATSAPP_1_DIGITS, 'Assalam o Alaikum! Mujhe Libaas Lane se dress order karni hai.')); ?>" target="_blank" style="color:#FFF6D1;text-decoration:underline;display:block;margin-bottom:3px;font-weight:bold;">
+                    &#128241; <?php echo e(WHATSAPP_1_DISPLAY); ?>
+                </a>
+                <a href="<?php echo e(whatsapp_url(WHATSAPP_2_DIGITS, 'Assalam o Alaikum! Mujhe Libaas Lane se dress order karni hai.')); ?>" target="_blank" style="color:#FFF6D1;text-decoration:underline;display:block;font-weight:bold;">
+                    &#128241; <?php echo e(WHATSAPP_2_DISPLAY); ?>
+                </a>
+            </div>
         </div>
     </div>
 

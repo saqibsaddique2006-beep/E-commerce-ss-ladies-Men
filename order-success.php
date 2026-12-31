@@ -131,6 +131,29 @@ require_once __DIR__ . '/header.php';
                 Grand Total (COD): <?php echo format_pkr($order['total_amount']); ?>
             </div>
 
+            <?php
+            // Customer apne confirm order ki receipt ek click mein WhatsApp par bhej sake
+            $wa_order_msg = "Assalam o Alaikum! Maine abhi SS E-Commerce (Libaas Lane) par order place kiya hai:\n" .
+                            "Order No: " . $order['order_number'] . "\n" .
+                            "Name: " . $order['customer_name'] . "\n" .
+                            "Phone: " . $order['phone'] . "\n" .
+                            "City: " . $order['city'] . "\n" .
+                            "Total (COD): " . format_pkr($order['total_amount']);
+            ?>
+            <div style="margin-top:18px;background-color:#ECFDF5;border:1px solid #10B981;border-radius:10px;padding:14px;">
+                <strong style="color:#065F46;display:block;margin-bottom:8px;font-size:14px;">
+                    &#128241; Apna Order Number WhatsApp par Bhejein (Fast Confirmation ke liye):
+                </strong>
+                <div style="display:flex;flex-wrap:wrap;gap:10px;">
+                    <a href="<?php echo e(whatsapp_url(WHATSAPP_1_DIGITS, $wa_order_msg)); ?>" target="_blank" style="background-color:#065F46;color:#FFFFFF;text-decoration:none;padding:9px 14px;border-radius:8px;font-weight:bold;font-size:13px;">
+                        Send on WhatsApp: <?php echo e(WHATSAPP_1_DISPLAY); ?>
+                    </a>
+                    <a href="<?php echo e(whatsapp_url(WHATSAPP_2_DIGITS, $wa_order_msg)); ?>" target="_blank" style="background-color:#047857;color:#FFFFFF;text-decoration:none;padding:9px 14px;border-radius:8px;font-weight:bold;font-size:13px;">
+                        Send on WhatsApp: <?php echo e(WHATSAPP_2_DISPLAY); ?>
+                    </a>
+                </div>
+            </div>
+
             <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end;">
                 <a href="index.php" style="background-color:#6B1426;color:#FFF6D1;text-decoration:none;padding:10px 18px;border-radius:8px;font-weight:bold;border:1px solid #D4AF37;">
                     Continue Shopping

@@ -163,6 +163,15 @@ require_once __DIR__ . '/header.php';
         <p style="margin:0 0 10px 0;font-size:14px;color:#4E0D1B;">
             <strong>Timings:</strong> Monday - Saturday (10:00 AM - 9:00 PM)
         </p>
+        <div style="margin:0 0 12px 0;background-color:#ECFDF5;border:1px solid #10B981;border-radius:8px;padding:10px;font-size:13px;">
+            <strong style="color:#065F46;display:block;margin-bottom:5px;">&#128241; WhatsApp Order &amp; Support:</strong>
+            <a href="<?php echo e(whatsapp_url(WHATSAPP_1_DIGITS, 'Assalam o Alaikum! Mujhe Libaas Lane se maloomat chahiye.')); ?>" target="_blank" style="display:block;color:#065F46;font-weight:bold;text-decoration:underline;margin-bottom:4px;">
+                <?php echo e(WHATSAPP_1_DISPLAY); ?>
+            </a>
+            <a href="<?php echo e(whatsapp_url(WHATSAPP_2_DIGITS, 'Assalam o Alaikum! Mujhe Libaas Lane se maloomat chahiye.')); ?>" target="_blank" style="display:block;color:#065F46;font-weight:bold;text-decoration:underline;">
+                <?php echo e(WHATSAPP_2_DISPLAY); ?>
+            </a>
+        </div>
         <p style="margin:0;font-size:13px;color:#5A382E;background-color:#FFFDF7;padding:10px;border-radius:8px;border:1px solid #E5C87B;">
             Har bheja gaya message seedha MySQL database ki <strong>messages</strong> table mein save hota hai.
         </p>

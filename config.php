@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 /**
  * ============================================================================
  * File Name: config.php
@@ -9,7 +9,7 @@
  * ============================================================================
  */
 
-// Database ki settings (XAMPP default ke mutabiq localhost aur root)
+// Database ki settings (InfinityFree MySQL details)
 define('DB_HOST', 'localhost');
 define('DB_USER', 'root');
 define('DB_PASS', '');
@@ -32,4 +32,13 @@ define('SMTP_USERNAME', 'your-email@gmail.com');       // Yahan apna Gmail likhe
 define('SMTP_APP_PASSWORD', 'your-16-char-app-password'); // Yahan Gmail App Password likhein
 define('ADMIN_ORDER_EMAIL', 'your-email@gmail.com');   // Jis email par order ki report chahiye
 define('MAIL_FROM_NAME', 'SS E-Commerce - Libaas Lane');
+
+// ============================================================================
+// WHATSAPP ORDER & SUPPORT NUMBERS
+// Har order page, header aur footer mein ye dono WhatsApp numbers show hote hain
+// ============================================================================
+define('WHATSAPP_1_DISPLAY', '+92 3291122507');
+define('WHATSAPP_1_DIGITS', '923291122507');
+define('WHATSAPP_2_DISPLAY', '+92 306863279');
+define('WHATSAPP_2_DIGITS', '92306863279');
 ?>

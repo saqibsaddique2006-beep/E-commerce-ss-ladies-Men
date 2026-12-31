@@ -100,6 +100,20 @@ function get_cart_count()
 }
 
 /**
+ * PHP Function: whatsapp_url()
+ * Kaam: Diye gaye WhatsApp number aur message ke sath clickable https://wa.me link banata hai.
+ */
+function whatsapp_url($digits, $message = '')
+{
+    $clean = preg_replace('/[^0-9]/', '', (string)$digits);
+    $url = 'https://wa.me/' . $clean;
+    if ($message !== '') {
+        $url .= '?text=' . rawurlencode($message);
+    }
+    return $url;
+}
+
+/**
  * PHP Function: render_product_card()
  * Kaam: Ek product ka card HTML + inline CSS ke sath render karta hai.
  * Ye function index.php, ladies.php, men.php aur product.php (Similar Dresses) mein

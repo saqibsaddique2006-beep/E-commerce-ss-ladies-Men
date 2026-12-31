@@ -40,7 +40,11 @@ $cart_count = get_cart_count();
     <span>
         <strong style="color:#FDE68A;">SS E-Commerce — Libaas Lane</strong> |
         Cash on Delivery All Over Pakistan |
-        <a href="price-list.php" style="color:#FDE68A;text-decoration:underline;font-weight:bold;">Check Festive Sale &amp; Price List</a>
+        WhatsApp Order:
+        <a href="<?php echo e(whatsapp_url(WHATSAPP_1_DIGITS, 'Assalam o Alaikum! Mujhe SS E-Commerce (Libaas Lane) se order karna hai.')); ?>" target="_blank" style="color:#FDE68A;text-decoration:underline;font-weight:bold;"><?php echo e(WHATSAPP_1_DISPLAY); ?></a>
+        &amp;
+        <a href="<?php echo e(whatsapp_url(WHATSAPP_2_DIGITS, 'Assalam o Alaikum! Mujhe SS E-Commerce (Libaas Lane) se order karna hai.')); ?>" target="_blank" style="color:#FDE68A;text-decoration:underline;font-weight:bold;"><?php echo e(WHATSAPP_2_DISPLAY); ?></a> |
+        <a href="price-list.php" style="color:#FFF6D1;text-decoration:underline;font-weight:bold;">Check Festive Sale</a>
     </span>
 </div>
 

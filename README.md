@@ -51,7 +51,7 @@ define('DB_NAME', 'if0_38xxxxxx_libaas');
 
 ## 3. Apni Tasveerein (`images/` folder) Badalne ka Tareeqa
 
-Tamam 16 products ki tasveerein `images/` folder mein hain (`ladies-1.png`–`ladies-8.png` aur `men-1.png`–`men-8.png`).
+Tamam 16 products ki tasveerein `images/` folder mein hain (`ladies-1.png`–`ladies-8.png` aur `men-1.png`–`men-8.png`), aur Home Page slider ki 5 badi banner images (`banner-1.png`–`banner-5.png`) bhi isi folder mein mojood hain.
 Apni tasveer lagane ke liye usi naam se `images/` mein replace kar dein, ya nayi image upload karke phpMyAdmin -> `products` table mein `image` column update kar dein.
 
 ---

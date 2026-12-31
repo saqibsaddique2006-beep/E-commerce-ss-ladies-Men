@@ -240,6 +240,25 @@ require_once __DIR__ . '/header.php';
                    style="display:block;text-align:center;background-color:#6B1426;color:#FFF6D1;text-decoration:none;padding:13px 18px;border-radius:10px;font-size:15px;font-weight:bold;border:2px solid #D4AF37;">
                     Proceed to Checkout &rarr;
                 </a>
+
+                <?php
+                // Cart items ka short summary text WhatsApp order ke liye tayyar karein
+                $wa_cart_lines = array('Assalam o Alaikum! Mera Libaas Lane Cart Order:');
+                foreach ($cart_items as $ci) {
+                    $wa_cart_lines[] = '- ' . $ci['name'] . ' (Size: ' . $ci['size'] . ', Qty: ' . $ci['quantity'] . ') = ' . format_pkr($ci['line_total']);
+                }
+                $wa_cart_lines[] = 'Grand Total: ' . format_pkr($grand_total);
+                $wa_cart_msg = implode("\n", $wa_cart_lines);
+                ?>
+                <div style="margin-top:14px;background-color:#ECFDF5;border:1px solid #10B981;border-radius:10px;padding:11px;font-size:12px;">
+                    <strong style="color:#065F46;display:block;margin-bottom:6px;">Ya Seedha WhatsApp Par Order Karein:</strong>
+                    <a href="<?php echo e(whatsapp_url(WHATSAPP_1_DIGITS, $wa_cart_msg)); ?>" target="_blank" style="display:block;background-color:#065F46;color:#FFFFFF;text-decoration:none;text-align:center;padding:8px;border-radius:7px;font-weight:bold;margin-bottom:6px;">
+                        &#128241; WhatsApp: <?php echo e(WHATSAPP_1_DISPLAY); ?>
+                    </a>
+                    <a href="<?php echo e(whatsapp_url(WHATSAPP_2_DIGITS, $wa_cart_msg)); ?>" target="_blank" style="display:block;background-color:#047857;color:#FFFFFF;text-decoration:none;text-align:center;padding:8px;border-radius:7px;font-weight:bold;">
+                        &#128241; WhatsApp: <?php echo e(WHATSAPP_2_DISPLAY); ?>
+                    </a>
+                </div>
             </div>
         </div>
     </form>
