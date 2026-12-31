@@ -6,7 +6,7 @@
  * PHP session start karti hai (taake shopping cart har page par chale),
  * aur poore project ke liye common helper functions faraham karti hai.
  * Ye file har page (index.php, ladies.php, men.php, product.php, price-list.php,
- * cart.php, checkout.php, order-success.php, about.php, contact.php, report.php)
+ * cart.php, checkout.php, order-success.php, about.php, contact.php)
  * mein include hoti hai.
  * ============================================================================
  */
@@ -81,7 +81,7 @@ function calculate_final_price($price, $discount_percent)
  */
 function format_pkr($amount)
 {
-    return CURRENCY_SYMBOL . ' ' . number_format((float)$amount, 0);
+    return SITE_CURRENCY . ' ' . number_format((float)$amount, 0);
 }
 
 /**

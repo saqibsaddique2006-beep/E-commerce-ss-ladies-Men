@@ -74,7 +74,6 @@ Apni tasveer lagane ke liye usi naam se `images/` mein replace kar dein, ya nayi
 | `track-order.php` | Order Number aur Phone Number darj karke live order status check karne ka page. |
 | `about.php` | Brand ke bare mein maloomat. |
 | `contact.php` | Contact form jo customer ka paigham `messages` table mein save karta hai. |
-| `report.php` | Project report page jo technologies, files aur live database statistics dikhata hai. |
 | `config.php` | Database aur Gmail SMTP (PHPMailer) ki settings rakhta hai. |
 | `db.php` | MySQL `mysqli` connection, PHP session start aur helper functions (`render_product_card`, `calculate_final_price`, `format_pkr`). |
 | `header.php` | Shared top bar, animated SVG logo (`SS E-Commerce / Libaas Lane`), responsive navbar aur live Cart counter. |

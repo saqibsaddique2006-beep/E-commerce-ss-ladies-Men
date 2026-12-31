@@ -6,7 +6,7 @@
  * Is mein top announcement strip, animated SVG logo (SS E-Commerce / Libaas Lane),
  * navigation menu (tamam pages ke links) aur live shopping cart counter shamil hai.
  * Ye file index.php, ladies.php, men.php, product.php, price-list.php, cart.php,
- * checkout.php, order-success.php, about.php, contact.php aur report.php se connect hai.
+ * checkout.php, order-success.php, about.php aur contact.php se connect hai.
  * ============================================================================
  */
 
@@ -120,8 +120,7 @@ $cart_count = get_cart_count();
                 'track-order.php' => 'Track Order',
                 'size-guide.php'  => 'Size Guide',
                 'about.php'       => 'About',
-                'contact.php'     => 'Contact',
-                'report.php'      => 'Report'
+                'contact.php'     => 'Contact'
             );
 
             // Har link ko loop mein render karein; active page ko light yellow/maroon highlight milega

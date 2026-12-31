@@ -4,7 +4,7 @@
  * File Name: footer.php
  * Ye shared footer file hai jo har page ke end mein include hoti hai.
  * Is mein brand ka taruf (SS E-Commerce / Libaas Lane), quick navigation links,
- * customer support details aur project report page ka link mojood hai.
+ * customer support details aur WhatsApp support links mojood hain.
  * Ye file tamam website pages se connect hoti hai.
  * ============================================================================
  */
@@ -57,7 +57,7 @@
             </div>
         </div>
 
-        <!-- Column 3: Information & Project Report -->
+        <!-- Column 3: Information -->
         <div style="flex:1 1 180px;min-width:170px;">
             <h4 style="margin:0 0 12px 0;color:#FDE68A;font-size:16px;border-bottom:1px solid #8C2D42;padding-bottom:6px;">
                 Information
@@ -68,7 +68,6 @@
                 <a href="about.php" style="color:#FFF6D1;text-decoration:none;">&#8250; About Brand</a>
                 <a href="contact.php" style="color:#FFF6D1;text-decoration:none;">&#8250; Contact Us</a>
                 <a href="checkout.php" style="color:#FFF6D1;text-decoration:none;">&#8250; Checkout (COD)</a>
-                <a href="report.php" style="color:#FDE68A;text-decoration:none;font-weight:bold;">&#8250; Project Report</a>
             </div>
         </div>
 

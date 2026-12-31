@@ -18,7 +18,7 @@ define('DB_NAME', 'libaas_lane');
 // Website ka naam aur currency settings
 define('SITE_NAME', 'SS E-Commerce');
 define('BRAND_SUBNAME', 'Libaas Lane');
-define('CURRENCY_SYMBOL', 'Rs.');
+define('SITE_CURRENCY', 'Rs.');
 
 // ============================================================================
 // GMAIL SMTP SETTINGS (PHPMailer ke liye)
@@ -29,7 +29,8 @@ define('CURRENCY_SYMBOL', 'Rs.');
 define('SMTP_HOST', 'smtp.gmail.com');
 define('SMTP_PORT', 587);
 define('SMTP_USERNAME', 'your-email@gmail.com');       // Yahan apna Gmail likhein
-define('SMTP_APP_PASSWORD', 'your-16-char-app-password'); // Yahan Gmail App Password likhein
+define('SMTP_APP_PASSWORD', 'rljr osme tshe ewdm
+'); // Yahan Gmail App Password likhein
 define('ADMIN_ORDER_EMAIL', 'your-email@gmail.com');   // Jis email par order ki report chahiye
 define('MAIL_FROM_NAME', 'SS E-Commerce - Libaas Lane');
 
